@@ -2,7 +2,7 @@
 
 A modern, full-featured online learning platform built with Next.js 16 (App Router), React 19, TypeScript strict mode, Tailwind CSS v4, shadcn/ui, Zustand, Framer Motion, and `@dnd-kit`.
 
-> **Live Demo**: _[Add your live Vercel URL here after deployment]_
+> **Live Demo**: [https://glynac-learning.vercel.app](https://glynac-learning.vercel.app)
 
 ---
 
